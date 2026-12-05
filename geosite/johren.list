@@ -1,0 +1,7 @@
+# Title: Surge RULE-SET - geosite:johren
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-05 04:10:56 UTC
+# Total Rules: 2
+#
+DOMAIN-SUFFIX,johren.games
+DOMAIN-SUFFIX,johren.net

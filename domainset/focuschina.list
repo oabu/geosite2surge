@@ -1,0 +1,10 @@
+# Title: Surge DOMAIN-SET - geosite:focuschina
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-05 04:10:56 UTC
+# Total Rules: 5
+#
+.focuschina.com
+.made-in-china.com
+.micstatic.com
+.trademessenger.com
+.vemic.com

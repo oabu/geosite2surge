@@ -1,0 +1,8 @@
+# Title: Surge DOMAIN-SET - geosite:flyio
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-05 04:10:56 UTC
+# Total Rules: 3
+#
+.fly.dev
+.fly.io
+.flyio.net

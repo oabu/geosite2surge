@@ -1,0 +1,7 @@
+# Title: Surge DOMAIN-SET - geosite:ceno
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-05 04:10:56 UTC
+# Total Rules: 2
+#
+.ceno.app
+.censorship.no

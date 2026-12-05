@@ -1,0 +1,7 @@
+# Title: Surge RULE-SET - geosite:coding
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-05 04:10:57 UTC
+# Total Rules: 2
+#
+DOMAIN-SUFFIX,coding.me
+DOMAIN-SUFFIX,coding.net

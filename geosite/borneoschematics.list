@@ -1,0 +1,10 @@
+# Title: Surge RULE-SET - geosite:borneoschematics
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-05 04:10:57 UTC
+# Total Rules: 5
+#
+DOMAIN-SUFFIX,borneo.world
+DOMAIN-SUFFIX,borneoasia.com
+DOMAIN-SUFFIX,borneoschematic.com
+DOMAIN-SUFFIX,bosharso.net
+DOMAIN-SUFFIX,hostborneo.org
