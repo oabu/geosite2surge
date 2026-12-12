@@ -1,0 +1,14 @@
+# Title: Surge RULE-SET - geosite:qingtingfm
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-12 12:15:15 UTC
+# Total Rules: 9
+#
+DOMAIN-SUFFIX,ad-cdn.qingting.fm
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn
+DOMAIN-SUFFIX,ad.qingting.fm
+DOMAIN-SUFFIX,ad.qtfm.cn
+DOMAIN-SUFFIX,adlaunch.qingting.fm
+DOMAIN-SUFFIX,adlaunch.qtfm.cn
+DOMAIN-SUFFIX,qingting.fm
+DOMAIN-SUFFIX,qingtingfm.com
+DOMAIN-SUFFIX,qtfm.cn

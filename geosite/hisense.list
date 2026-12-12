@@ -1,0 +1,13 @@
+# Title: Surge RULE-SET - geosite:hisense
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-12 12:15:15 UTC
+# Total Rules: 8
+#
+DOMAIN-SUFFIX,hisense-home.com
+DOMAIN-SUFFIX,hisense.com
+DOMAIN-SUFFIX,hisensehitachi.com
+DOMAIN-SUFFIX,hisensekf.com
+DOMAIN-SUFFIX,hismarttv.com
+DOMAIN-SUFFIX,juhaokan.org
+DOMAIN-SUFFIX,ronshen.com.cn
+DOMAIN-SUFFIX,vidda.tv

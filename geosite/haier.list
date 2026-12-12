@@ -1,0 +1,12 @@
+# Title: Surge RULE-SET - geosite:haier
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-12 12:15:15 UTC
+# Total Rules: 7
+#
+DOMAIN-SUFFIX,casarte.com
+DOMAIN-SUFFIX,ehaier.com
+DOMAIN-SUFFIX,haier.com
+DOMAIN-SUFFIX,haier.net
+DOMAIN-SUFFIX,haiercash.com
+DOMAIN-SUFFIX,haiersmarthomes.com
+DOMAIN-SUFFIX,leader.com.cn

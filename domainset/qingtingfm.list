@@ -1,0 +1,14 @@
+# Title: Surge DOMAIN-SET - geosite:qingtingfm
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-12 12:15:15 UTC
+# Total Rules: 9
+#
+.ad-cdn.qingting.fm
+.ad-cdn.qtfm.cn
+.ad.qingting.fm
+.ad.qtfm.cn
+.adlaunch.qingting.fm
+.adlaunch.qtfm.cn
+.qingting.fm
+.qingtingfm.com
+.qtfm.cn

@@ -1,0 +1,10 @@
+# Title: Surge RULE-SET - geosite:hupu
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-12 12:15:15 UTC
+# Total Rules: 5
+#
+DOMAIN-SUFFIX,hoopchina.com.cn
+DOMAIN-SUFFIX,hupu.com
+DOMAIN-SUFFIX,hupucdn.com
+DOMAIN-SUFFIX,shihuo.cn
+DOMAIN-SUFFIX,shihuocdn.cn

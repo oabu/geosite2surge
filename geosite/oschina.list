@@ -1,0 +1,9 @@
+# Title: Surge RULE-SET - geosite:oschina
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-12 12:15:15 UTC
+# Total Rules: 4
+#
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
+DOMAIN-SUFFIX,oschina.net
