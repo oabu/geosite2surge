@@ -1,0 +1,10 @@
+# Title: Surge RULE-SET - geosite:aliyun-drive
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-19 01:57:34 UTC
+# Total Rules: 5
+#
+DOMAIN-SUFFIX,alipan.com
+DOMAIN-SUFFIX,aliyundrive.cloud
+DOMAIN-SUFFIX,aliyundrive.com
+DOMAIN-SUFFIX,aliyundrive.net
+DOMAIN-SUFFIX,yunpan.aliyun.com
