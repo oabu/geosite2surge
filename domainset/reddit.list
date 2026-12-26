@@ -1,0 +1,18 @@
+# Title: Surge DOMAIN-SET - geosite:reddit
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-26 02:50:49 UTC
+# Total Rules: 13
+#
+.redd.it
+.reddit.app.link
+.reddit.com
+.reddit.map.fastly.net
+.redditblog.com
+.reddithelp.com
+.redditinc.com
+.redditmail.com
+.redditmedia.com
+.redditspace.com
+.redditstatic.com
+.redditstatus.com
+.reddituploads.com

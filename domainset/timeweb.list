@@ -1,0 +1,15 @@
+# Title: Surge DOMAIN-SET - geosite:timeweb
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-26 02:50:49 UTC
+# Total Rules: 10
+#
+.timeweb.cloud
+.timeweb.com
+.timeweb.org
+.timeweb.tech
+.timewebcloud.kz
+.tw1.ru
+.tw1.su
+.twc1.net
+.twcstorage.ru
+.webtm.ru

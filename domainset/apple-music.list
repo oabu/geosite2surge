@@ -1,0 +1,24 @@
+# Title: Surge DOMAIN-SET - geosite:apple-music
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-26 02:50:49 UTC
+# Total Rules: 19
+#
+.applemusic.berlin
+.applemusic.co
+.applemusic.com
+.applemusic.com.au
+.applemusic.hamburg
+.applemusic.wang
+.applemusicconnect.com
+.applemusicfestival.com
+.music.apple.com
+.musickit.net
+.wwwapplemusic.com
+amp-api-edge.media.apple.com
+amp-api-edge.music.apple.com
+amp-api.music.apple.com
+js-cdn.music.apple.com
+music.apple.com
+musicstatus.music.apple.com
+play.music.apple.com
+speedysub.music.apple.com

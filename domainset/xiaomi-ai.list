@@ -1,0 +1,10 @@
+# Title: Surge DOMAIN-SET - geosite:xiaomi-ai
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2026-12-26 02:50:49 UTC
+# Total Rules: 5
+#
+.miaibox.com
+.mimo.mi.com
+.mimo.xiaomi.com
+.xiaoaiassist.com
+.xiaomimimo.com
