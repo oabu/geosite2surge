@@ -1,0 +1,8 @@
+# Title: Surge RULE-SET - geosite:elevenlabs
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:30 UTC
+# Total Rules: 3
+#
+DOMAIN-SUFFIX,elevenlabs.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,elevenlabsusercontent.com

@@ -1,0 +1,7 @@
+# Title: Surge DOMAIN-SET - geosite:flowus
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:30 UTC
+# Total Rules: 2
+#
+.allflow.cn
+.flowus.cn

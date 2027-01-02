@@ -1,0 +1,11 @@
+# Title: Surge RULE-SET - geosite:meadjohnson
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:30 UTC
+# Total Rules: 6
+#
+DOMAIN-SUFFIX,enfinitas.com.cn
+DOMAIN-SUFFIX,meadjohnson.com
+DOMAIN-SUFFIX,meadjohnson.com.cn
+DOMAIN-SUFFIX,meadjohnson.com.hk
+DOMAIN-SUFFIX,meadjohnson.com.tw
+DOMAIN-SUFFIX,meadjohnson.net

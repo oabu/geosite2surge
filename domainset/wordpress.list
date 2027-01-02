@@ -1,0 +1,17 @@
+# Title: Surge DOMAIN-SET - geosite:wordpress
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:31 UTC
+# Total Rules: 12
+#
+.videopress.com
+.w.org
+.wordcamp.org
+.wordpress.com
+.wordpress.net
+.wordpress.org
+.wordpress.tv
+.wp-themes.com
+.wp.com
+.wpvip.com
+stats.wordpress.com
+stats.wp.com

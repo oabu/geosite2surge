@@ -1,0 +1,10 @@
+# Title: Surge RULE-SET - geosite:imdb
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:30 UTC
+# Total Rules: 5
+#
+DOMAIN-SUFFIX,boxofficemojo.com
+DOMAIN-SUFFIX,imdb
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,imdb.to
+DOMAIN-SUFFIX,media-imdb.com

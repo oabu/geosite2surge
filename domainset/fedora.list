@@ -1,0 +1,11 @@
+# Title: Surge DOMAIN-SET - geosite:fedora
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:30 UTC
+# Total Rules: 6
+#
+.fedoraforum.org
+.fedorainfracloud.org
+.fedoramagazine.org
+.fedorapeople.org
+.fedoraproject.org
+.getfedora.org

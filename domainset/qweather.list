@@ -1,0 +1,10 @@
+# Title: Surge DOMAIN-SET - geosite:qweather
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:31 UTC
+# Total Rules: 5
+#
+.hecdn.net
+.heweather.net
+.qweather.com
+.qweather.net
+.qweatherapi.com

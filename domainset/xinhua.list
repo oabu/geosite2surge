@@ -1,0 +1,14 @@
+# Title: Surge DOMAIN-SET - geosite:xinhua
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:31 UTC
+# Total Rules: 9
+#
+.cnfin.com
+.mcndata.cn
+.news.cn
+.newscdn.cn
+.newsimg.cn
+.shuwen.com
+.xinhuanet.com
+.xinhuaxmt.com
+.xinhuazhiyun.com

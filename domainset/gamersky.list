@@ -1,0 +1,11 @@
+# Title: Surge DOMAIN-SET - geosite:gamersky
+# Source: Loyalsoldier/v2ray-rules-dat
+# Updated: 2027-01-02 03:14:30 UTC
+# Total Rules: 6
+#
+.click.gamersky.com
+.gamersky.com
+.ja.gamersky.com
+.ja1.gamersky.com
+.ja2.gamersky.com
+.wmbd.gamersky.com
